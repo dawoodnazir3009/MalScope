@@ -1,0 +1,20 @@
+{
+  "VirtualAllocEx": ["process injection", "Allocates memory in another process."],
+  "WriteProcessMemory": ["process injection", "Writes bytes into another process's address space."],
+  "CreateRemoteThread": ["process injection", "Starts a thread in another process."],
+  "RegSetValueEx": ["persistence", "Writes data to a registry value."],
+  "CreateService": ["persistence", "Registers a service with the Service Control Manager."],
+  "InternetOpen": ["networking", "Initializes a WinINet session."],
+  "WSAStartup": ["networking", "Initializes the Winsock library."],
+  "connect": ["networking", "Connects a socket to a remote address."],
+  "URLDownloadToFile": ["networking", "Downloads a URL to a local file."],
+  "CreateFile": ["file operations", "Opens or creates a file, device, or other I/O object."],
+  "WriteFile": ["file operations", "Writes bytes to an open handle."],
+  "DeleteFile": ["file operations", "Deletes a named file."],
+  "IsDebuggerPresent": ["anti-debug", "Checks whether the calling process is being debugged."],
+  "CheckRemoteDebuggerPresent": ["anti-debug", "Checks whether a specified process is being debugged."],
+  "CryptEncrypt": ["cryptography", "Encrypts data with a CryptoAPI key."],
+  "BCryptEncrypt": ["cryptography", "Encrypts data with a Windows CNG key."],
+  "GetAsyncKeyState": ["keyboard input", "Queries the state of a specified key."],
+  "SetWindowsHookEx": ["keyboard input", "Installs an application or system hook."]
+}

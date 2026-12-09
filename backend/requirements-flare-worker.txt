@@ -1,0 +1,6 @@
+capstone
+httpx
+pefile
+psutil
+pydantic
+yara-python

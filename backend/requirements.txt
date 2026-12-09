@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy[asyncio]>=2,<3
+aiomysql
+cryptography
+alembic
+pydantic-settings
+python-multipart
+PyJWT
+argon2-cffi
+celery[redis]
+pefile
+capstone
+yara-python
+httpx
+matplotlib
